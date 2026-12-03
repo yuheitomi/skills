@@ -39,7 +39,7 @@ Start from the matching template and decide each block against the repo:
 - Remove plugins, ignore patterns, `sortTailwindcss`, the `vitest` lint plugin and `test:` blocks for things the repo doesn't have.
 - Set `internalPattern`, `sortTailwindcss.stylesheet` and ignore paths from what you found, not from the template defaults.
 - For each optional variant in the framework reference, check its signal table. Include a variant only when its signal is present; list the others as offers.
-- Check versions with `scripts/check-versions.sh`. Respect `HOLD` entries (notably: vite-plus stays on 0.3.x while `@cloudflare/vitest-plugin` is used).
+- Check versions with `scripts/check-versions.sh`. Respect the `HOLD` entries it reports; each hold's reason is in the template's `versions.txt`.
 - Merge, don't overwrite: keep existing custom plugins, `define`, `server`, `build` and alias settings unless they conflict with the baseline.
 
 ### 3. Confirm with the user
